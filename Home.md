@@ -3,6 +3,11 @@
 # tslint-folders TODO
 
 __________________
+## tech
+
+* [ ] avoid rollup including `testHarness`
+
+__________________
 ## migration to github
 
 * [x] move todo.md to this Wiki
