@@ -15,6 +15,7 @@ __________________
 * [ ] add semantic-release, like tslint-ban-snippets - but with travis -> npm disabled
 - [ ] run tslint tests via jest - like tslint-ban-snippets
 - [ ] travis build, release notes etc.
+- [ ] up readme on how to consume - since path to rule.js is different ? - ref tslint-ban-snippets
 
 * [ ] fork to 2nd project tslint-folders-diagrams
 * [ ] setup that project, removing the rules
