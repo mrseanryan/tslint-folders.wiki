@@ -14,6 +14,7 @@ __________________
 
 * [ ] add semantic-release, like tslint-ban-snippets - but with travis -> npm disabled
 - [ ] run tslint tests via jest - like tslint-ban-snippets
+- [ ] solve circular dep flagged in yarn test:prod
 - [ ] travis build, release notes etc.
 - [ ] up readme on how to consume - since path to rule.js is different ? - ref tslint-ban-snippets
 
