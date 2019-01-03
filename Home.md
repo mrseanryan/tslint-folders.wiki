@@ -17,10 +17,20 @@ __________________
 * [ ] clean up, publish
 * [ ] finish and publish the diagrams project (consuming this one)
 
+- review vs:
+
+https://github.com/mrseanryan/tslint-ban-snippets
+
+https://github.com/Microsoft/vscode-json-languageservice
+
+https://github.com/ismailhabib/actrix
+
 __________________
 ## TODO
 
 - [ ] add `"noUnusedLocals": true` and clear dead code/imports
+
+- [ ] throw if config has circ reference
 
 - [ ] ?dogfood via top tslint json, and add diagram
 
