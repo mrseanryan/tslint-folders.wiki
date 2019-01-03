@@ -5,7 +5,7 @@
 __________________
 ## migration to github
 
-* [ ] move todo.md to this Wiki
+* [x] move todo.md to this Wiki
 
 * [ ] add semantic-release, like tslint-ban-snippets - but with travis -> npm disabled
 - [ ] run tslint tests via jest - like tslint-ban-snippets
