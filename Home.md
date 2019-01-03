@@ -8,6 +8,9 @@ __________________
 * [ ] move todo.md to this Wiki
 
 * [ ] add semantic-release, like tslint-ban-snippets - but with travis -> npm disabled
+- [ ] run tslint tests via jest - like tslint-ban-snippets
+- [ ] travis build, release notes etc.
+
 * [ ] fork to 2nd project tslint-folders-diagrams
 * [ ] setup that project, removing the rules
 * [ ] remove the diagrams from this project
@@ -16,4 +19,15 @@ __________________
 
 __________________
 ## TODO
+
+- [ ] add `"noUnusedLocals": true` and clear dead code/imports
+
+- [ ] ?dogfood via top tslint json, and add diagram
+
+- [ ] ?custom rule `summarize-code` - lists files, counts files and LOC - use static members, 'end of linting' event?
+
+- [ ] ? peer dependency scanner (good for tslint-folders)
+https://david-dm.org/inversify/InversifyJS/#info=peerDependenciess
+
+__________________
 
