@@ -18,14 +18,16 @@ __________________
 - [x] travis build, release notes etc.
 - [x] up readme on how to consume - since path to rule.js is different ? - ref tslint-ban-snippets
 
-* [ ] fork to 2nd project `tslint-folders-diagrams`
-* [ ] setup that project, removing the rules
+* [x] fork to 2nd project `tslint-folders-diagrams`
+* [x] setup that project, removing the rules
 
-* [ ] remove the diagrams from this project (breaking change!)
-* [ ] add coverage to readme
-* [ ] up readme to ref `tslint-folders-diagrams`
-* [ ] clean up, publish
-* [ ] finish and publish the diagrams project (consuming this one)
+* [x] remove the diagrams from this project (breaking change!)
+* [x] add coverage to readme
+* [x] up readme to ref `tslint-folders-diagrams`
+* [x] clean up, publish
+* [x] finish and publish the diagrams project (consuming this one)
+
+* [ ] consume in WM!
 
 - review vs:
 
