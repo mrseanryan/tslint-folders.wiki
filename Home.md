@@ -5,22 +5,25 @@
 __________________
 ## tech
 
-* [ ] avoid rollup including `testHarness`
+* [x] avoid jest including `testHarness`
 
 __________________
 ## migration to github
 
 * [x] move todo.md to this Wiki
 
-* [ ] add semantic-release, like tslint-ban-snippets - but with travis -> npm disabled
-- [ ] run tslint tests via jest - like tslint-ban-snippets
-- [ ] solve circular dep flagged in yarn test:prod
-- [ ] travis build, release notes etc.
-- [ ] up readme on how to consume - since path to rule.js is different ? - ref tslint-ban-snippets
+* [x] add semantic-release, like tslint-ban-snippets - but with travis -> npm disabled
+- [x] run tslint tests via jest - like tslint-ban-snippets
+- [x] solve circular dep flagged in yarn test:prod
+- [x] travis build, release notes etc.
+- [x] up readme on how to consume - since path to rule.js is different ? - ref tslint-ban-snippets
 
-* [ ] fork to 2nd project tslint-folders-diagrams
+* [ ] fork to 2nd project `tslint-folders-diagrams`
 * [ ] setup that project, removing the rules
-* [ ] remove the diagrams from this project
+
+* [ ] remove the diagrams from this project (breaking change!)
+* [ ] add coverage to readme
+* [ ] up readme to ref `tslint-folders-diagrams`
 * [ ] clean up, publish
 * [ ] finish and publish the diagrams project (consuming this one)
 
